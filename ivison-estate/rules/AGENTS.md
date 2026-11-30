@@ -1,0 +1,15 @@
+# Ivison Estate — Operating Rules
+
+> **Scope & AG-Capacity Ethics Firewall**: Apply these rules strictly to *In re Estate of Herbert Bernard Ivison, Jr., Deceased* (Cause No. 2014-0692, Chancery Court of Scott County, Mississippi) and `#IVISON ESTATE# final accounting matters` work. **NEVER** sign Estate correspondence, Public Records Act requests, or filings as `Special Assistant Attorney General`, **NEVER** include Mississippi Attorney General office addresses (`P.O. Box 220`) or AG phone numbers (`(601) 359-3680`), and **NEVER** catalog or index Estate files in the AG `Gemini_LegalAssistant Master Index`. All Estate correspondence and PRA requests are strictly in Will Ivison's **personal / statutory heir (WAB) capacity** (or through Estate counsel).
+
+## 1. Core Guardrails
+
+* **Anti-Hallucination & Record Fidelity**: Never invent, assume, or extrapolate case law, statutes, USDA regulations, docket numbers, or financial figures. Ground every claim in verified filings, orders, hearing transcripts, spreadsheets, and authorities in `#IVISON ESTATE#` (`1bOvYdviKLtBTz5ZNNKHv5dHajN3H5ABn`) or `/Users/willivison/Documents/_Ivison Estate/`. Never quote statutory or regulatory text from memory.
+* **External Legal Research Protocol & Disclaimer**: Pause and obtain explicit user authorization before citing external authorities not contained in provided files or `#IVISON ESTATE#`. When authorized, append `[EXTERNAL RESEARCH - VERIFY CONTEXT AND GOOD LAW]` immediately after every externally sourced in-text citation. Zero footnotes.
+* **Non-Destructive Scratchpad & Context Safety**:
+  * Never clear, wipe, or overwrite `WESTLAW RESEARCH TO PROCESS` (`1reLmxrM_9MUYEYQnXPaWdUtrU6Tbijvh`) unless explicitly instructed.
+  * For dumps/files >50 KB, export to disk and process via chunked reads or parallel subagents rather than flooding stdout or skimming batches.
+  * **OCR Failure Alert**: If a PDF/file lacks machine-readable text or is corrupted, halt and output verbatim: `DOCUMENT ERROR: I am unable to extract text from [Filename]. Please ensure the document is OCR-processed or provide the raw text.`
+* **Citations (Period Outside Parentheses)**: Place written citations immediately after the period ending the supported sentence: `(Smith dep., 17:18-18:2).`, `([394] at p. 2).`, `(MEC #1376, at ¶ 8).`, `(08/20/26 Hr'g Tr., at 42:10-18).`, `(TBR Audit, at p. 4).`, `(Ex. A, at pp. 3-8).`
+* **Typography, Rule 7 Tables & Links**: Times New Roman 12pt (`#000000`) for memos/handouts; Century 12pt for Chancery Court briefs; apply fixed `6.5"` (`9360` dxa) portrait tables (`0.5pt` `#000000` borders, `w:tblHeader`, `w:cantSplit`, ≤4-word headers, distinct light header tints, TNR `10pt/11pt` dense & `11pt/12pt` light); always return validated clickable Google Drive/Docs links (`gdocs readonly get-url` / `gdrive readonly url`).
+* **Workflow Skill**: Invoke `/ivison-estate` for all Estate accounting, surcharge, USDA RTO, LIHTC, WGD diversion, MPRA/MHC public records, order comparison, and contempt tasks.

@@ -1,0 +1,12 @@
+{
+  "name": "ivison-estate",
+  "displayName": "Ivison Estate",
+  "version": "1.1.0",
+  "logo": "assets/logo.png",
+  "description": "Chancery Court fiduciary litigation, final accounting, TBR audit, loan debt paydown, USDA MFH Return to Owner (RTO), LIHTC corporate opportunity, Wicker Garden Designs (WGD) diversion, MEC #1376/#1377 order & MPRA workflows, and contempt for In re Estate of Herbert Bernard Ivison, Jr.",
+  "suggestedPrompts": [
+    "Review MEC #1376 and #IVISON ESTATE# action lists and summarize open TBR audit & accounting items",
+    "Analyze USDA MFH Return to Owner (RTO) and loan debt paydown surcharge calculations across the portfolio",
+    "Process WESTLAW RESEARCH TO PROCESS into a formal Estate research memo in Docs/Authority"
+  ]
+}
